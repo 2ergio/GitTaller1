@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ciudades - Practica Git 2</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" integrity="sha384-4m9BQ9N+V1u3P9/hbS5xvFfXjv5oT3GQJjmrIYfMG57iVjBjca5cPr9kfSFa0B95" crossorigin="anonymous">
+  <style>
+    body {
+      background: linear-gradient(135deg, #eef2ff, #ffffff);
+      min-height: 100vh;
+      padding-top: 40px;
+    }
+    .table-container {
+      background: rgba(255,255,255,.95);
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.08);
+      padding: 24px;
+    }
+    h1 {
+      margin-bottom: 16px;
+      font-weight: 700;
+      color: #2a3d66;
+    }
+    .badge-site {
+      margin-right: 6px;
+      margin-bottom: 4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="table-container">
+      <h1>Ciudades y Características</h1>
+      <p class="text-muted">Ejemplo de tabla generada automáticamente desde un arreglo de objetos en JavaScript.</p>
+      <div class="table-responsive">
+        <table class="table table-hover table-bordered align-middle">
+          <thead class="table-dark">
+            <tr>
+              <th>Ciudad</th>
+              <th>Habitantes</th>
+              <th>Altitud (m)</th>
+              <th>Temperatura promedio (°C)</th>
+              <th>Coordenadas</th>
+              <th>Sitios de interés</th>
+            </tr>
+          </thead>
+          <tbody id="cityTable"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
