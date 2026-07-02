@@ -20,6 +20,39 @@ const cities = [
       '01': 'Jardín Botánico',
       '02': 'Parque Explora'
     }
+  },
+  {
+    nombre: 'Cali',
+    habitantes: 2400000,
+    altitud: 1018,
+    temperaturaPromedio: 24,
+    coordenadas: [3.4516, -76.5320],
+    sitiosInteres: {
+      '01': 'Parque de los Gatos',
+      '02': 'Zoológico de Cali'
+    }
+  },
+  {
+    nombre: 'Barranquilla',
+    habitantes: 1200000,
+    altitud: 18,
+    temperaturaPromedio: 28,
+    coordenadas: [10.9685, -74.7813],
+    sitiosInteres: {
+      '01': 'Malecón',
+      '02': 'Museo del Caribe'
+    }
+  },
+  {
+    nombre: 'Cartagena',
+    habitantes: 980000,
+    altitud: 2,
+    temperaturaPromedio: 30,
+    coordenadas: [10.3910, -75.4794],
+    sitiosInteres: {
+      '01': 'Ciudad Amurallada',
+      '02': 'Castillo San Felipe'
+    }
   }
 ];
 
