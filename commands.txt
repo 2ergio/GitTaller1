@@ -1,18 +1,32 @@
+
+# Cambia al directorio del proyecto practicagit2
 cd "c:\Users\sergi\OneDrive\Documentos\Sena ADSO\Profe Walter\Versionamiento\Git\Taller\practicagit2"
 
+# Inicializa un repositorio Git vacío en este directorio
 git init
 
+# Añade los archivos principales al área de preparación para el primer commit
 git add index.html app.js commands.txt
 
+# Crea el primer commit con los archivos iniciales del proyecto
 git commit -m "Inicializa proyecto practicagit2 con index.html, app.js y commands.txt"
 
+# Añade todos los cambios nuevos o modificados en el directorio
 git add .
+
+# Crea un commit con los cambios de estilo y la tabla generada desde JavaScript
 git commit -m "Agrega estilos y tabla generada desde JavaScript"
 
 git add .
+
+# Crea un commit con la actualización del arreglo de ciudades y la presentación
 git commit -m "Actualiza arreglo con más ciudades y mejora presentación"
 
-# Para vincular con GitHub, use un comando similar (requiere repositorio remoto existente o credenciales de GitHub):
-# git remote add origin https://github.com/<usuario>/practicagit2.git
-# git branch -M main
-# git push -u origin main
+# Vincula el repositorio local con un remoto en GitHub
+git remote add origin https://github.com/2ergio/Taller-Git
+
+# Cambia el nombre de la rama principal a main (opcional pero estándar)
+git branch -M main
+
+# Envía la rama principal al repositorio remoto y configura seguimiento
+git push -u origin main
